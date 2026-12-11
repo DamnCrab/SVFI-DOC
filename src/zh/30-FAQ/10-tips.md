@@ -30,7 +30,7 @@ permalink: /zh/pages/useful-tips/
 
 ![img](/screenshots/zh/37-export-settings.png)
 
-> 弹出文件夹内的"日期.settings.ini"文件即为您的设置文件。
+> 出现「生成设置文件成功」通知后，即可在弹出的文件夹中找到导出的 `settings.ini` 设置快照。
 
 ![img](/screenshots/zh/38-settings-ini.png)
 

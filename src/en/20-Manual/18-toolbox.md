@@ -63,9 +63,15 @@ Both sit on the right of the Advanced toolbox page (red box below).
 
 Click **Start Remote SR Service** to get a web link that can control SVFI on this machine from another device.
 
-Currently only **image super-resolution** is supported over the remote UI.
+Open the link in a browser on your phone or another device. Once the page shows **Client connected**, you can upload an image or video. The screenshot shows a photo as an example.
 
-Typical use case: upload a photo from your phone, pick a model, and run super-resolution.
+1. Upload the file and click **Init Task**.
+2. Under **Output & Model**, select an output format, super-resolution algorithm, and model. Choose a process preset or tile size if needed.
+3. Click **Start Task** and follow progress in the **Process Log**.
+
+<div align=center>
+<img src="/screenshots/en/30-remote-sr.png" alt="Remote super-resolution page with the upload area, Init Task, Output &amp; Model settings, and Process Log" width="600">
+</div>
 
 ::: warning
 Do not share this link publicly.
@@ -78,6 +84,12 @@ Start a local HLS stream of the selected task so you can watch the output (in-pr
 1. Select the task in the input list.
 2. Turn **Enable Streaming** on.
 3. Pick an audio track and subtitle track if needed.
-4. When ready, a stream URL appears; open it in an HLS-capable player.
+4. When the stream is ready, open the first URL in your browser to use the built-in player. To watch in another HLS-capable player, open the second URL, which ends in `.m3u8`.
+
+<div align=center>
+<img src="/screenshots/en/46-streaming.png" alt="Streaming page with audio and subtitle controls, a browser URL, an HLS playlist URL, and the built-in player" width="600">
+</div>
+
+The red box shows both URLs. The screenshot uses `[host]` as a placeholder. Use the addresses shown by SVFI.
 
 Turn streaming off before you remove or replace that task.

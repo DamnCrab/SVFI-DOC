@@ -36,7 +36,7 @@ For professional version users: It is recommended to be familiar with the releas
 
 ### Importing Settings
 
-> Simply drag the settings file into the software to complete the settings loading, and a successful loading will pop up the following reminder.
+> Drag the settings file into SVFI to load it. On success, SVFI shows a **Config Loaded** notification. The screenshot shows this notification after loading a preset.
 
 ![img](/screenshots/en/39-config-loaded.png)
 
